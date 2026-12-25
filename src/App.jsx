@@ -74,7 +74,7 @@ function ProfileNavLinks() {
   return (
     <div className="profile-nav-links">
       <a
-        href="/assets/AISHWARYA-SINGADI-RESUME.docx"
+        href={`${import.meta.env.BASE_URL}assets/AISHWARYA-SINGADI-RESUME.docx`}
         download
         aria-label="Download Aishwarya Singadi's resume"
         title="Download Resume"
@@ -456,7 +456,7 @@ function App() {
           <div className="portrait-backdrop" />
           <div className="portrait-frame">
             <img
-              src="/assets/aishwarya-profile.jpeg"
+              src={`${import.meta.env.BASE_URL}assets/aishwarya-profile.jpeg`}
               alt="Aishwarya Singadi"
               width="768"
               height="768"

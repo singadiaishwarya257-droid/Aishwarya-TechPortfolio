@@ -16,6 +16,13 @@ npm run build
 npm run preview
 ```
 
+## GitHub Pages deployment
+
+The `Deploy to GitHub Pages` workflow builds the Vite app and deploys `dist/`
+on every push to `main`. In the repository's **Settings → Pages**, select
+**GitHub Actions** as the source. A manual deployment can also be started from
+the **Actions** tab.
+
 ## Notes
 
 - The portfolio uses the original dark navy/cyan/violet premium visual system with a light-mode switcher.
